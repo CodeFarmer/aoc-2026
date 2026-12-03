@@ -12,8 +12,8 @@
 #...#"))
 
 (deftest is-square-test
-  (is (not (square? input-0 [0 0] 1)))
-  (is (square? input-0 [0 0] 4)))
+  (is (not (square? input-0 [0 0] [1 0])))
+  (is (square? input-0 [0 0] [4 0])))
 
 (deftest count-squares-test
   (is (= 1 (count-squares input-0 [0 0]))))
@@ -53,14 +53,14 @@
 ;; part 2
 
 (deftest square-rot-test
-  (is (square-rot? (tmap "#...#
+  (is (square? (tmap "#...#
 .....
 .....
 .....
 #...#")
                    [0 0]
                    [4 0]))
-  (is (square-rot? (tmap ".#...
+  (is (square? (tmap ".#...
 ....#
 .....
 #....
